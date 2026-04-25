@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ladakh AI Guide — Your Intelligent Travel Companion</title>
+  <meta name="description"
+    content="Discover Ladakh with AI-powered travel planning. Explore stunning destinations, get personalized tips, and plan your perfect Himalayan adventure.">
+  <meta name="keywords"
+    content="Ladakh, travel, tourism, AI guide, Pangong Lake, Nubra Valley, Himalayas, trip planner">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="loader-ring"></div>
+    <p>Loading Ladakh</p>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#places">Places</a>
+    <a href="#tips">Travel Tips</a>
+    <a href="#planner">Plan Trip</a>
+    <a href="#ai-guide">AI Guide</a>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">
+      <div class="logo-icon">🏔</div>
+      <span>Ladakh AI Guide</span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#places">Places</a>
+      <a href="#tips">Travel Tips</a>
+      <a href="#planner">Plan Trip</a>
+      <a href="#ai-guide">AI Guide</a>
+      <a href="#ai-guide" class="nav-cta">Ask AI ✦</a>
+    </div>
+    <div class="hamburger" aria-label="Menu toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Stunning Ladakh landscape with mountains and lake" loading="eager">
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge"><span class="dot"></span> AI-Powered Travel Guide</div>
+      <h1>Discover the Magic of <span class="gradient-text">Ladakh</span></h1>
+      <p>Let our intelligent guide help you explore the land of high passes — from pristine lakes to ancient
+        monasteries, plan your dream Himalayan journey.</p>
+      <div class="hero-btns">
+        <a href="#places" class="btn-primary">Explore Destinations →</a>
+        <a href="#ai-guide" class="btn-secondary">💬 Chat with AI Guide</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img reveal">
+          <img src="images/monastery.png" alt="Ancient Buddhist monastery in Ladakh">
+          <div class="img-overlay"></div>
+        </div>
+        <div class="about-text reveal reveal-delay-1">
+          <div class="section-tag">About Ladakh</div>
+          <h2>The Land of High Passes</h2>
+          <p>Ladakh, nestled in the northernmost region of India, is a mesmerizing land where barren mountains meet
+            crystal-clear lakes and ancient Buddhist culture thrives in centuries-old monasteries.</p>
+          <p>From the turquoise waters of Pangong Lake to the sand dunes of Nubra Valley, every corner of Ladakh tells a
+            story of resilience, beauty, and spiritual depth. It's not just a destination — it's a transformative
+            experience.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <div class="num" data-target="45" data-suffix="+">0+</div>
+              <div class="label">Destinations</div>
+            </div>
+            <div class="stat">
+              <div class="num" data-target="5359" data-suffix="m">0m</div>
+              <div class="label">Highest Pass</div>
+            </div>
+            <div class="stat">
+              <div class="num" data-target="1000" data-suffix="+">0+</div>
+              <div class="label">Years of Culture</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PLACES ===================== -->
+  <section class="places" id="places">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Top Destinations</div>
+        <h2>Must-Visit Places in Ladakh</h2>
+        <p>From serene lakes to thrilling mountain passes, explore Ladakh's most iconic destinations handpicked by our
+          AI.</p>
+      </div>
+      <div class="places-grid">
+        <!-- Card 1 -->
+        <div class="place-card reveal">
+          <div class="card-img">
+            <img src="images/pangong.png" alt="Pangong Lake with turquoise waters">
+            <span class="card-badge">📍 4,350m Altitude</span>
+          </div>
+          <div class="card-body">
+            <h3>Pangong Tso Lake</h3>
+            <p class="card-desc">A 134km long endorheic lake extending from India to Tibet. Its mesmerizing color shifts
+              from azure to turquoise throughout the day, creating an otherworldly spectacle.</p>
+            <div class="card-meta">
+              <span>⏱ 5 hrs from Leh</span>
+              <span>🗓 Jun – Sep</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="place-card reveal reveal-delay-1">
+          <div class="card-img">
+            <img src="images/nubra.png" alt="Nubra Valley sand dunes">
+            <span class="card-badge">📍 3,048m Altitude</span>
+          </div>
+          <div class="card-body">
+            <h3>Nubra Valley</h3>
+            <p class="card-desc">Known as the "Valley of Flowers," Nubra features surreal sand dunes, double-humped
+              Bactrian camels, and the stunning Diskit Monastery overlooking the vast valley.</p>
+            <div class="card-meta">
+              <span>⏱ 4 hrs from Leh</span>
+              <span>🗓 May – Oct</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="place-card reveal reveal-delay-2">
+          <div class="card-img">
+            <img src="images/magnetic.png" alt="Magnetic Hill road in Ladakh">
+            <span class="card-badge">📍 Mystery Spot</span>
+          </div>
+          <div class="card-body">
+            <h3>Magnetic Hill</h3>
+            <p class="card-desc">This gravity-defying hill on the Leh-Kargil highway creates an optical illusion where
+              vehicles appear to roll uphill on their own — a must-see natural wonder.</p>
+            <div class="card-meta">
+              <span>⏱ 30 min from Leh</span>
+              <span>🗓 Year Round</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="place-card reveal">
+          <div class="card-img">
+            <img src="images/khardungla.png" alt="Khardung La mountain pass">
+            <span class="card-badge">📍 5,359m Altitude</span>
+          </div>
+          <div class="card-body">
+            <h3>Khardung La Pass</h3>
+            <p class="card-desc">One of the highest motorable passes in the world. The journey offers breathtaking
+              panoramic views of the Karakoram and Himalayas with colorful prayer flags.</p>
+            <div class="card-meta">
+              <span>⏱ 1.5 hrs from Leh</span>
+              <span>🗓 Jun – Oct</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="place-card reveal reveal-delay-1">
+          <div class="card-img">
+            <img src="images/monastery.png" alt="Thiksey Monastery">
+            <span class="card-badge">📍 Heritage Site</span>
+          </div>
+          <div class="card-body">
+            <h3>Thiksey Monastery</h3>
+            <p class="card-desc">A 12-storey hilltop monastery resembling Tibet's Potala Palace. Home to a stunning
+              15-meter Maitreya Buddha statue and offering panoramic valley views.</p>
+            <div class="card-meta">
+              <span>⏱ 20 min from Leh</span>
+              <span>🗓 Year Round</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="place-card reveal reveal-delay-2">
+          <div class="card-img">
+            <img src="images/hero.png" alt="Zanskar and Indus river confluence">
+            <span class="card-badge">📍 Natural Wonder</span>
+          </div>
+          <div class="card-body">
+            <h3>Sangam Point</h3>
+            <p class="card-desc">The magical confluence of the Indus and Zanskar rivers, where two distinctly colored
+              waterways merge — a stunning visual treat surrounded by dramatic gorges.</p>
+            <div class="card-meta">
+              <span>⏱ 35 min from Leh</span>
+              <span>🗓 Year Round</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRAVEL TIPS ===================== -->
+  <section class="tips" id="tips">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Essential Tips</div>
+        <h2>Travel Smart in Ladakh</h2>
+        <p>Expert advice powered by AI to make your Ladakh journey safe, comfortable, and unforgettable.</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip-card reveal">
+          <div class="tip-icon">🫁</div>
+          <h3>Acclimatize First</h3>
+          <p>Spend your first 1–2 days resting in Leh at 3,500m. Avoid strenuous activity, stay hydrated, and let your
+            body adjust to the altitude gradually.</p>
+        </div>
+        <div class="tip-card reveal reveal-delay-1">
+          <div class="tip-icon">🧳</div>
+          <h3>Pack in Layers</h3>
+          <p>Temperatures range from -15°C to 30°C. Pack thermals, a windproof jacket, sunscreen (SPF 50+), UV
+            sunglasses, and comfortable trekking shoes.</p>
+        </div>
+        <div class="tip-card reveal reveal-delay-2">
+          <div class="tip-icon">📋</div>
+          <h3>Get Permits Ready</h3>
+          <p>Inner Line Permits are required for Nubra, Pangong, and other restricted areas. Apply online 2–3 days
+            before or at the DC office in Leh town.</p>
+        </div>
+        <div class="tip-card reveal reveal-delay-3">
+          <div class="tip-icon">💰</div>
+          <h3>Carry Cash</h3>
+          <p>ATMs are limited outside Leh and often unreliable. Carry sufficient cash for remote areas. Most local shops
+            don't accept cards or UPI.</p>
+        </div>
+        <div class="tip-card reveal">
+          <div class="tip-icon">🏥</div>
+          <h3>Health Precautions</h3>
+          <p>Carry Diamox for altitude sickness, a basic medical kit, and prescription medicines. The nearest major
+            hospital is in Leh — plan accordingly.</p>
+        </div>
+        <div class="tip-card reveal reveal-delay-1">
+          <div class="tip-icon">📱</div>
+          <h3>Limited Connectivity</h3>
+          <p>Only BSNL and Jio postpaid SIMs work reliably. Download offline maps and essential info before heading to
+            remote areas beyond Leh.</p>
+        </div>
+        <div class="tip-card reveal reveal-delay-2">
+          <div class="tip-icon">🚗</div>
+          <h3>Road Conditions</h3>
+          <p>Roads can be unpredictable. Hire experienced local drivers, always carry extra fuel, and check pass
+            openings with BRO updates before departing.</p>
+        </div>
+        <div class="tip-card reveal reveal-delay-3">
+          <div class="tip-icon">🌿</div>
+          <h3>Respect the Land</h3>
+          <p>Ladakh is ecologically fragile. Avoid single-use plastics, stick to marked trails, and respect local
+            customs at monasteries and sacred sites.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRIP PLANNER ===================== -->
+  <section class="planner" id="planner">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Plan Your Journey</div>
+        <h2>AI-Powered Trip Planner</h2>
+        <p>Tell us your preferences and our AI will craft a personalized itinerary for your Ladakh adventure.</p>
+      </div>
+      <div class="planner-wrap">
+        <div class="planner-info reveal">
+          <h3>Why Plan with Us?</h3>
+          <p>Our AI analyzes weather patterns, road conditions, festival dates, and traveler reviews to create the
+            perfect itinerary tailored to your needs.</p>
+          <div class="planner-features">
+            <div class="planner-feature">
+              <div class="feat-icon">🤖</div>
+              <div>
+                <h4>AI-Optimized Routes</h4>
+                <p>Smart routing that accounts for altitude acclimatization and road conditions.</p>
+              </div>
+            </div>
+            <div class="planner-feature">
+              <div class="feat-icon">🌦</div>
+              <div>
+                <h4>Weather Intelligence</h4>
+                <p>Real-time weather data integration to plan around the best conditions.</p>
+              </div>
+            </div>
+            <div class="planner-feature">
+              <div class="feat-icon">📊</div>
+              <div>
+                <h4>Budget Estimation</h4>
+                <p>Accurate cost breakdowns for accommodation, transport, and activities.</p>
+              </div>
+            </div>
+            <div class="planner-feature">
+              <div class="feat-icon">🎉</div>
+              <div>
+                <h4>Festival Calendar</h4>
+                <p>Time your visit with vibrant Ladakhi festivals like Hemis and Losar.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="planner-form reveal reveal-delay-1">
+          <h3>✦ Start Planning</h3>
+          <form id="planner-form">
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" id="fullname" placeholder="Enter your name" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="travel-date">Travel Date</label>
+                <input type="date" id="travel-date" required>
+              </div>
+              <div class="form-group">
+                <label for="duration">Duration</label>
+                <select id="duration" required>
+                  <option value="">Select duration</option>
+                  <option value="3-4">3 – 4 Days</option>
+                  <option value="5-7">5 – 7 Days</option>
+                  <option value="8-10">8 – 10 Days</option>
+                  <option value="10+">10+ Days</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="travelers">Travelers</label>
+                <select id="travelers" required>
+                  <option value="">How many?</option>
+                  <option value="solo">Solo</option>
+                  <option value="couple">Couple</option>
+                  <option value="3-5">3 – 5</option>
+                  <option value="6+">6+</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="budget">Budget</label>
+                <select id="budget" required>
+                  <option value="">Select budget</option>
+                  <option value="budget">Budget (₹15K–25K)</option>
+                  <option value="mid">Mid-Range (₹25K–50K)</option>
+                  <option value="premium">Premium (₹50K+)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="interests">Interests</label>
+              <textarea id="interests" placeholder="e.g., Photography, trekking, monasteries, bike trip..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Generate AI Itinerary →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AI CHATBOT ===================== -->
+  <section class="ai-section" id="ai-guide">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">AI Assistant</div>
+        <h2>Your Intelligent Ladakh Guide</h2>
+        <p>Ask anything about Ladakh — routes, permits, packing, culture — our AI has got you covered.</p>
+      </div>
+      <div class="ai-content">
+        <div class="ai-info reveal">
+          <h2>Chat with <span class="gradient-text">Ladakh AI</span></h2>
+          <p>Our AI guide is trained on extensive Ladakh travel data, local insights, and real traveler experiences. Get
+            instant, accurate answers to all your travel queries.</p>
+          <div class="ai-features">
+            <div class="ai-feat">
+              <div class="check">✓</div>Real-time route & road condition info
+            </div>
+            <div class="ai-feat">
+              <div class="check">✓</div>Permit requirements & application help
+            </div>
+            <div class="ai-feat">
+              <div class="check">✓</div>Best time to visit each destination
+            </div>
+            <div class="ai-feat">
+              <div class="check">✓</div>Local food & culture recommendations
+            </div>
+            <div class="ai-feat">
+              <div class="check">✓</div>Altitude sickness prevention tips
+            </div>
+            <div class="ai-feat">
+              <div class="check">✓</div>Budget-friendly accommodation options
+            </div>
+          </div>
+          <a href="#" class="btn-primary"
+            onclick="document.querySelector('.chat-input input').focus(); return false;">Start a Conversation →</a>
+        </div>
+        <div class="chatbot-demo reveal reveal-delay-1">
+          <div class="chat-header">
+            <div class="chat-avatar">🤖</div>
+            <div class="chat-header-info">
+              <h4>Ladakh AI Guide</h4>
+              <span>Online</span>
+            </div>
+          </div>
+          <div class="chat-messages">
+            <div class="chat-msg bot">👋 Julley! I'm your Ladakh AI Guide. Ask me anything about traveling to Ladakh —
+              best places, tips, permits, or help planning your trip!</div>
+          </div>
+          <div class="chat-input">
+            <input type="text" id="chat-input-field" placeholder="Ask about Ladakh..." autocomplete="off">
+            <button id="chat-send-btn" aria-label="Send message">➤</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>🏔 Ladakh <span>AI Guide</span></h3>
+        <p>Your intelligent companion for exploring the breathtaking landscapes and rich culture of Ladakh. Powered by
+          AI, built with love for the mountains.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#places">Destinations</a>
+        <a href="#tips">Travel Tips</a>
+        <a href="#planner">Trip Planner</a>
+        <a href="#ai-guide">AI Guide</a>
+      </div>
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <a href="#">Pangong Lake</a>
+        <a href="#">Nubra Valley</a>
+        <a href="#">Khardung La</a>
+        <a href="#">Leh Town</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#">Permit Guide</a>
+        <a href="#">Packing List</a>
+        <a href="#">Road Status</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Ladakh AI Guide. Crafted with ❤ in the Himalayas.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    window.addEventListener('mouseover', initLandbot, { once: true });
+    window.addEventListener('touchstart', initLandbot, { once: true });
+    var myLandbot;
+    function initLandbot() {
+      if (!myLandbot) {
+        var s = document.createElement('script');
+        s.type = "module"
+        s.async = true;
+        s.addEventListener('load', function () {
+          var myLandbot = new Landbot.Livechat({
+            configUrl: 'https://storage.googleapis.com/landbot.online/v3/H-3410155-FYN9IHEU269VV22E/index.json',
+          });
+        });
+        s.src = 'https://cdn.landbot.io/landbot-3/landbot-3.0.0.mjs';
+        var x = document.getElementsByTagName('script')[0];
+        x.parentNode.insertBefore(s, x);
+      }
+    }
+  </script>
+  </script>
+  </script>
+</body>
+</script>
+</body>
+
+</html>
